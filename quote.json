@@ -3,10 +3,10 @@
   "prevClose": 201.1517,
   "change": 1.4483,
   "pct": 0.72,
-  "marketTime": "2026-12-12T08:02:48+00:00",
+  "marketTime": "2026-12-12T23:59:49+00:00",
   "currency": "EUR",
   "exchange": "Euronext Paris (Boursorama)",
   "source": "boursorama",
   "timeIsFetch": true,
-  "fetchedAt": "2026-12-12T08:02:48.685057+00:00"
+  "fetchedAt": "2026-12-12T23:59:49.488084+00:00"
 }
