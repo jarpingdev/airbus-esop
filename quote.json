@@ -1,12 +1,12 @@
 {
-  "price": 196.82,
-  "prevClose": 196.82,
-  "change": 0.0,
-  "pct": 0.0,
-  "marketTime": "2026-12-18T07:19:43+00:00",
+  "price": 196.58,
+  "prevClose": 196.8162,
+  "change": -0.2362,
+  "pct": -0.12,
+  "marketTime": "2026-12-18T14:07:15+00:00",
   "currency": "EUR",
   "exchange": "Euronext Paris (Boursorama)",
   "source": "boursorama",
   "timeIsFetch": true,
-  "fetchedAt": "2026-12-18T07:19:43.484494+00:00"
+  "fetchedAt": "2026-12-18T14:07:15.488829+00:00"
 }
