@@ -1,11 +1,12 @@
 {
-  "price": 207.45,
-  "prevClose": 207.45,
-  "change": 0.0,
-  "pct": 0.0,
-  "marketTime": "2026-12-22T20:21:27+01:00",
+  "price": 209.65,
+  "prevClose": 207.41,
+  "change": 2.24,
+  "pct": 1.08,
+  "marketTime": "2026-12-23T10:52:13+00:00",
   "currency": "EUR",
-  "exchange": "Börse Frankfurt (XETRA)",
-  "source": "boerse-frankfurt",
-  "fetchedAt": "2026-12-23T03:32:36.919819+00:00"
+  "exchange": "Euronext Paris (Boursorama)",
+  "source": "boursorama",
+  "timeIsFetch": true,
+  "fetchedAt": "2026-12-23T10:52:13.903111+00:00"
 }
